@@ -1,5 +1,11 @@
 # Sweph
 
+> This is the repository for the legacy Swiss Ephemeris 2 bindings.
+>
+> Astrodienst AG now publishes official Node.js bindings for Swiss Ephemeris 3 as [`swisseph3`](https://github.com/aloistr/nse3). See the [migration guide](https://github.com/aloistr/nse3#migration-from-sweph).
+>
+> The original `sweph` package remains available on npm for applications that use Swiss Ephemeris 2.
+
 The definitive Swiss Ephemeris bindings for Node.js  
 Everything you need to create Astrology and Astronomy applications with JavaScript and Node.JS
 
